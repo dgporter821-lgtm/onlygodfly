@@ -1,0 +1,14 @@
+app = "onlygodfly"
+primary_region = "ams"
+
+[env]
+  PORT = "8080"
+  TARGET = "https://ns.mgiwqlpvxy.sbs:2097"
+
+[[services]]
+  internal_port = 8080
+  protocol = "tcp"
+
+  [[services.ports]]
+    port = 443
+    handlers = ["tls"]
